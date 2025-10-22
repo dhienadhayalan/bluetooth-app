@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bluetooth Scanner</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🔵 Bluetooth Device Scanner</h1>
+    <p>This app scans for nearby Bluetooth devices and connects to one.</p>
+
+    <div class="buttons">
+      <button id="scan">Scan Devices</button>
+      <button id="disconnect" disabled>Disconnect</button>
+    </div>
+
+    <div id="device-info" class="info"></div>
+
+    <div class="log-section">
+      <h3>Logs:</h3>
+      <pre id="log"></pre>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
